@@ -13,11 +13,16 @@ tags:
   - Blog
 status: published
 ---
+
+{{< toc mobile_only=true is_open=true >}}
+
 Alan Watts once said that the meaning of life is just to be alive. It is so plain and so obvious, yet everybody rushes around in a panic as if it were necessary to achieve something far beyond themselves.
 
 I left the office in October. For a few days, I really didn't know where to go and what to do. When a long journey ends, the apartment gets quiet, and the calendar becomes strangely empty. I made a cup of coffee, sat by the window, and thought: Okay, now what?
 
 I want to continue doing work that interests me, but I am learning to approach it with a completely different mindset. Modern society often teaches us that suffering, stress, and high productivity equal virtue, while rest and play are shameful. But life was never meant to be a constant struggle for a score.
+
+## 1. Stoic Principles That Stood Out
 
 I've been watching videos about Stoicism. A few core principles really stood out to me:
 
@@ -31,7 +36,11 @@ I've been watching videos about Stoicism. A few core principles really stood out
 
 Instead of feeling exhausted and anxious, I am choosing a player mindset: relaxing, letting go of inner friction, and living fully in the present.
 
+## 2. Lessons From My Son
+
 I saw this clearly through my AuDHD son. For two years, he has gone to the pool every single day after school. At first, he couldn't even pass Swim 1. But he kept showing up, day after day, simply enjoying the water without worrying about perfection. Now, he is preparing for his Bronze Medallion. Watching him taught me what it means to hand yourself another chance, not because you have to prove anything to the world, but because you genuinely love the process.
+
+## 3. Playing the Game After PhD
 
 The past weeks after my PhD are the first time in a long while that I don't feel like I'm answering to a scoreboard. Instead, I see life as an avatar experience. In a game, when your character faces a challenge or a setback, the person sitting behind the screen remains safe and whole. The avatar experiences the quest, but the player holds the peace.
 
