@@ -22,7 +22,7 @@ I left the office in October. For a few days, I really didn't know where to go a
 
 I want to continue doing work that interests me, but I am learning to approach it with a completely different mindset. Modern society often teaches us that suffering, stress, and high productivity equal virtue, while rest and play are shameful. But life was never meant to be a constant struggle for a score.
 
-## 1. Stoic Principles That Stood Out
+## 1. Stoic Principles 
 
 I've been watching videos about Stoicism. A few core principles really stood out to me:
 
