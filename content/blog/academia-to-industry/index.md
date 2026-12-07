@@ -10,7 +10,9 @@ tags:
   - Career Transition
   - Academia to Industry
 status: published
+
 ---
+{{< toc mobile_only=true is_open=true >}}
 
 After finishing my master’s degree in 2010, I spent three years working in industry before moving into academia as a lecturer. In September 2026, after completing my PhD, I decided to head back to industry once more.
 

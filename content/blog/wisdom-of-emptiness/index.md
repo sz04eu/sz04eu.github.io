@@ -12,6 +12,8 @@ tags:
   - Blog
 status: published
 ---
+{{< toc mobile_only=true is_open=true >}}
+
 ## 1. The Paradox of Atrophy
 An older gentleman my wife cares for has lived with a brain tumor for over two decades. Years ago, surgeons removed most of it, but intentionally left a small piece because it was dangerously close to his cranial nerves.
 
